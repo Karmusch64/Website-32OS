@@ -1,0 +1,25 @@
+@font-face {
+	font-family: "Linux Libertine Bold";
+	src: url("font/LinLibertine_RBah.ttf") format("truetype")
+}
+
+body {
+	font-size: 24px;
+	margin-left: 80px;
+	margin-right: 80px;
+}
+
+h1 {
+	text-align: center;
+	font-family: "Linux Libertine Bold", serif;
+}
+p {
+	line-height: 1.5;
+	font-family: "Linux Libertine Bold", serif;
+}
+
+main {
+	max-width: 900px;
+	margin: 0 auto;
+	padding: 20px;
+}
