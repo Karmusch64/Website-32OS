@@ -23,3 +23,7 @@ main {
 	margin: 0 auto;
 	padding: 20px;
 }
+a {
+	line-height: 1.5;
+	font-family: "Linux Libertine Bold", serif;
+}
