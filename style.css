@@ -27,3 +27,7 @@ a {
 	line-height: 1.5;
 	font-family: "Linux Libertine Bold", serif;
 }
+img {
+	display: block;
+	margin: auto;
+}
